@@ -41,3 +41,5 @@ Power BI Desktop, Power Query, DAX
 
 ## Note
 The first and last months of the data are incomplete, so the sharp drop in September 2018 is not a real fall in sales.
+
+📧 [devenderpr73@gmail.com](mailto:devenderpr73@gmail.com) · 🔗 [LinkedIn](https://www.linkedin.com/in/devenderkumar7)
